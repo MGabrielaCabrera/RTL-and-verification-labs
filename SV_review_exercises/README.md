@@ -6,6 +6,7 @@
    The counter should increment on every rising clock edge only when enable is high. 
    When reset is high, the counter should return to zero.
 3. Design a combinational circuit that takes an 8-bit input and outputs 1 if the number of 
+<<<<<<< HEAD
    ones in the input is odd (odd parity), and 0 otherwise.
 4. Design a Moore FSM that detects the sequence 1011 on a serial input din, with overlapping 
    allowed. The output detected should be high for one clock cycle after the last bit of the
@@ -50,3 +51,6 @@
     (mem[rd_ptr]), so the data is available in the same cycle in which empty is low. Also 
     provide an output count with the number of stored elements.
 
+=======
+   ones in the input is odd (odd parity), and 0 otherwise.
+>>>>>>> 6d84b80 (README file)
