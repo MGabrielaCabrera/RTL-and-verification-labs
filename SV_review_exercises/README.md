@@ -15,6 +15,9 @@
    and must produce srst_n, which asserts asynchronously but deasserts synchronously with 
    clk. Use a two-flip-flop chain. Then, use srst_n to reset an 8-bit register q that loads
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 6a875e2 (Gray counter and toggle synchronizer exercises)
    d on every clock edge.
 6. Design a parameterizable N-bit counter whose output is in Gray code. Internally, keep a
    binary counter and convert it to Gray code. Include a synchronous active-high reset and
@@ -26,6 +29,7 @@
    two-flip-flop chain in the destination domain, and detect the edge to regenerate the 
    pulse. Assume pulses in clk_a are separated by enough cycles for the transfer to 
    complete.
+<<<<<<< HEAD
 8. Mealy FSM for a vending machine that sells one product for 15 cents. It accepts only 
    nickels (5 cents) and dimes (10 cents), never both in the same cycle. 
    The output dispense must go high in the same cycle in which the coin that completes 
@@ -53,3 +57,7 @@
 =======
    d on every clock edge.
 >>>>>>> 33e73f1 (Reset synchronizer and sequence detector fsm)
+=======
+
+   Missing: mealy machine, interfaces, enum pointers
+>>>>>>> 6a875e2 (Gray counter and toggle synchronizer exercises)
