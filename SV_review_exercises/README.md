@@ -38,6 +38,7 @@
    received values into a sum register. A transfer happens on a clock edge where both valid 
    and ready are high. The consumer’s ready is driven by an external stall input 
    (ready = ~stall). Connect everything in a top module.
+<<<<<<< HEAD
 10. Design a traffic light controller whose states are an enum RED, GREEN, YELLOW. Each state
     lasts a different number of clock cycles (RED = 6, GREEN = 4, YELLOW = 2). When the timer
     expires, advance to the following state using the enum method next() (no case for the 
@@ -53,3 +54,7 @@
 =======
    d on every clock edge.
 >>>>>>> 33e73f1 (Reset synchronizer and sequence detector fsm)
+=======
+
+   Missing: enum pointers, pulse synchronizer
+>>>>>>> e22b061 (Mealy fsm and interface exercises)
