@@ -14,7 +14,6 @@
 5. Design a reset synchronizer. The module receives an asynchronous active-low reset arst_n
    and must produce srst_n, which asserts asynchronously but deasserts synchronously with 
    clk. Use a two-flip-flop chain. Then, use srst_n to reset an 8-bit register q that loads
-<<<<<<< HEAD
    d on every clock edge.
 6. Design a parameterizable N-bit counter whose output is in Gray code. Internally, keep a
    binary counter and convert it to Gray code. Include a synchronous active-high reset and
@@ -38,29 +37,15 @@
    received values into a sum register. A transfer happens on a clock edge where both valid 
    and ready are high. The consumer’s ready is driven by an external stall input 
    (ready = ~stall). Connect everything in a top module.
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 1e8d03b (Enum exercise)
 10. Design a traffic light controller whose states are an enum RED, GREEN, YELLOW. Each state
     lasts a different number of clock cycles (RED = 6, GREEN = 4, YELLOW = 2). When the timer
     expires, advance to the following state using the enum method next() (no case for the 
     transitions). Then write a testbench-style initial block that: (1) iterates over all the 
     enum values using first(), next() and num() and prints each one with name(), and (2) 
     prints the state on every clock cycle for 30 cycles.
-<<<<<<< HEAD
 11. Design a parameterizable synchronous FIFO with DATA_WIDTH bits and DEPTH entries (DEPTH
     is a power of two). It has a single clock, a synchronous active-high reset, write enable 
     wr_en, read enable rd_en, and flags full and empty. A write when full and a read when 
     empty must be ignored. The read data rd_data must show the oldest element combinationally 
     (mem[rd_ptr]), so the data is available in the same cycle in which empty is low. Also 
     provide an output count with the number of stored elements.
-=======
-   d on every clock edge.
->>>>>>> 33e73f1 (Reset synchronizer and sequence detector fsm)
-=======
-=======
->>>>>>> 1e8d03b (Enum exercise)
-
-   Missing: enum pointers, pulse synchronizer
->>>>>>> e22b061 (Mealy fsm and interface exercises)
